@@ -1,0 +1,31 @@
+<!doctype html><html lang="ps-AF" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>پاڼه ونه موندل شوه</title>
+<style>body{font:1.05rem/1.8 Tahoma,Arial,sans-serif;color:#172b3a;background:#f8f6f0;margin:0}
+main{max-width:36rem;margin:12vh auto;padding:1.4rem}a{color:#176b60;padding:.4rem}</style></head>
+<body><a href="#main">اصلي منځپانګې ته ورشئ</a><main id="main"><p>کابل پوهنتون</p>
+<h1>پاڼه ونه موندل شوه</h1><a id="portal-home" href="./index.html">کورپاڼه</a></main>
+<script>
+(async () => {
+  const configured = "";
+  const link = document.getElementById("portal-home");
+  const url = new URL(location.href);
+  const parts = url.pathname.split("/");
+  const localized = parts.findIndex((part) => ["ps-AF","fa-AF","en"].includes(part));
+  if (configured) { link.href = new URL("index.html", configured); return; }
+  if (localized >= 0) { link.href = parts.slice(0, localized + 1).join("/") + "/index.html"; return; }
+  let path = new URL(".", url);
+  for (let depth = 0; depth < 8; depth++) {
+    try {
+      const reply = await fetch(new URL("ps-AF/index.html", path));
+      if (reply.ok && (await reply.text()).includes("data-public-default=")) {
+        link.href = new URL("index.html", path);
+        return;
+      }
+    } catch {}
+    const parent = new URL("..", path);
+    if (parent.href === path.href) break;
+    path = parent;
+  }
+})();
+</script></body></html>
