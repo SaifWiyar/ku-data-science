@@ -1,0 +1,357 @@
+[
+  {
+    "id": "DS4A2",
+    "code": "DS-4A2",
+    "semester": 8,
+    "group": "ai",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS321",
+      "MATH401"
+    ],
+    "corequisites": [],
+    "tools": [
+      "PyTorch",
+      "Scikit-learn"
+    ],
+    "title": {
+      "en": "Advanced Machine Learning and Deep Learning",
+      "ps-AF": "پرمختللې ماشيني او ژوره زده‌کړه",
+      "fa-AF": "یادگیری پیشرفته ماشین و یادگیری عمیق"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4A3",
+    "code": "DS-4A3",
+    "semester": 7,
+    "group": "ai",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS321",
+      "STAT201"
+    ],
+    "corequisites": [],
+    "tools": [
+      "Python",
+      "NumPy",
+      "PyTorch"
+    ],
+    "title": {
+      "en": "Reinforcement Learning",
+      "ps-AF": "تقویتي زده‌کړه",
+      "fa-AF": "یادگیری تقویتی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4B1",
+    "code": "DS-4B1",
+    "semester": 8,
+    "group": "engineering",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS322",
+      "DS323"
+    ],
+    "corequisites": [],
+    "tools": [
+      "Apache Spark",
+      "Apache Airflow",
+      "DuckDB"
+    ],
+    "title": {
+      "en": "Advanced Data Engineering",
+      "ps-AF": "پرمختللې د ډیټا انجنیري",
+      "fa-AF": "انجنیری پیشرفته داده"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4B2",
+    "code": "DS-4B2",
+    "semester": 7,
+    "group": "engineering",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS302",
+      "DS322"
+    ],
+    "corequisites": [],
+    "tools": [
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "title": {
+      "en": "NoSQL Databases and Distributed Data Management",
+      "ps-AF": "NoSQL ډیټابېسونه او د وېشل شوې ډیټا مدیریت",
+      "fa-AF": "دیتابیس‌های NoSQL و مدیریت داده توزیع‌شده"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4B3",
+    "code": "DS-4B3",
+    "semester": 7,
+    "group": "engineering",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS322",
+      "DS302"
+    ],
+    "corequisites": [],
+    "tools": [
+      "Apache Spark",
+      "DuckDB"
+    ],
+    "title": {
+      "en": "Real-Time Data and Stream Processing",
+      "ps-AF": "هممهاله ډیټا او د بهیر پروسس",
+      "fa-AF": "داده بلادرنگ و پردازش جریان"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4C1",
+    "code": "DS-4C1",
+    "semester": 7,
+    "group": "analytics",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS221",
+      "STAT321"
+    ],
+    "corequisites": [],
+    "tools": [
+      "Power BI Desktop",
+      "LibreOffice",
+      "Statsmodels"
+    ],
+    "title": {
+      "en": "Advanced Business Intelligence and Financial Analytics",
+      "ps-AF": "پرمختللې سوداګریزه ځیرکتیا او مالي تحلیل",
+      "fa-AF": "هوشمندی پیشرفته تجاری و تحلیل مالی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4C2",
+    "code": "DS-4C2",
+    "semester": 7,
+    "group": "analytics",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "STAT221",
+      "STAT301"
+    ],
+    "corequisites": [],
+    "tools": [
+      "R",
+      "Python",
+      "SciPy"
+    ],
+    "title": {
+      "en": "Bayesian Statistics",
+      "ps-AF": "بېزي احصایه",
+      "fa-AF": "احصائیه بیزی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4C3",
+    "code": "DS-4C3",
+    "semester": 7,
+    "group": "analytics",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "STAT301",
+      "STAT321"
+    ],
+    "corequisites": [],
+    "tools": [
+      "R",
+      "Statsmodels"
+    ],
+    "title": {
+      "en": "Econometrics",
+      "ps-AF": "اقتصادسنجونه",
+      "fa-AF": "اقتصادسنجی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4D1",
+    "code": "DS-4D1",
+    "semester": 7,
+    "group": "applied",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "DS201",
+      "DS221"
+    ],
+    "corequisites": [],
+    "tools": [
+      "QGIS",
+      "GeoPandas"
+    ],
+    "title": {
+      "en": "Geospatial Data Science and GIS",
+      "ps-AF": "جغرافیایي ډیټا ساینس او GIS",
+      "fa-AF": "Data Science مکانی و GIS"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4D2",
+    "code": "DS-4D2",
+    "semester": 7,
+    "group": "applied",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "STAT301",
+      "DS301"
+    ],
+    "corequisites": [],
+    "tools": [
+      "Python",
+      "R"
+    ],
+    "title": {
+      "en": "Bioinformatics and Healthcare Analytics",
+      "ps-AF": "حیاتي معلوماتپوهنه او روغتیايي تحلیل",
+      "fa-AF": "بیوانفورماتیک و تحلیل داده صحی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4D3",
+    "code": "DS-4D3",
+    "semester": 7,
+    "group": "applied",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "STAT321",
+      "DS301"
+    ],
+    "corequisites": [],
+    "tools": [
+      "QGIS",
+      "R"
+    ],
+    "title": {
+      "en": "Agricultural and Environmental Data Science",
+      "ps-AF": "کرنیز او چاپېریالي ډیټا ساینس",
+      "fa-AF": "Data Science زراعتی و محیط زیست"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4E1",
+    "code": "DS-4E1",
+    "semester": 7,
+    "group": "methods",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "MATH121",
+      "MATH123"
+    ],
+    "corequisites": [],
+    "tools": [
+      "NumPy",
+      "SciPy",
+      "GNU Octave"
+    ],
+    "title": {
+      "en": "Numerical Analysis and Scientific Computing",
+      "ps-AF": "عددي تحلیل او علمي محاسبه",
+      "fa-AF": "تحلیل عددی و محاسبات علمی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4E2",
+    "code": "DS-4E2",
+    "semester": 7,
+    "group": "methods",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "MATH121",
+      "MATH123"
+    ],
+    "corequisites": [],
+    "tools": [
+      "SciPy",
+      "SymPy"
+    ],
+    "title": {
+      "en": "Differential Equations and Mathematical Modeling",
+      "ps-AF": "تفاضلي معادلې او ریاضیکي ماډل جوړونه",
+      "fa-AF": "معادلات تفاضلی و مدل‌سازی ریاضی"
+    },
+    "ministryCategory": "elective"
+  },
+  {
+    "id": "DS4E3",
+    "code": "DS-4E3",
+    "semester": 8,
+    "group": "methods",
+    "credits": 4,
+    "practical": 2,
+    "theory": 2,
+    "kind": "candidate",
+    "prerequisites": [
+      "MATH401",
+      "MATH121"
+    ],
+    "corequisites": [],
+    "tools": [
+      "SciPy",
+      "Python"
+    ],
+    "title": {
+      "en": "Operations Research and Advanced Optimization",
+      "ps-AF": "عملیاتي څېړنه او پرمختللی بهینه‌کول",
+      "fa-AF": "تحقیق در عملیات و بهینه‌سازی پیشرفته"
+    },
+    "ministryCategory": "elective"
+  }
+]

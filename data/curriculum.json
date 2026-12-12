@@ -1,0 +1,1226 @@
+{
+  "version": "recovery-158",
+  "credits": 158,
+  "semesters": [
+    20,
+    19,
+    20,
+    19,
+    19,
+    21,
+    20,
+    20
+  ],
+  "courses": [
+    {
+      "id": "CS101",
+      "code": "CS-101",
+      "semester": 1,
+      "group": "computing",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "JupyterLab",
+        "Git"
+      ],
+      "title": {
+        "en": "Programming Fundamentals with Python",
+        "ps-AF": "له پایتون سره د پروګرام لیکنې بنسټونه",
+        "fa-AF": "مبانی برنامه‌نویسی با پایتون"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "MATH101",
+      "code": "MATH-101",
+      "semester": 1,
+      "group": "math",
+      "credits": 3,
+      "practical": 0,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "GeoGebra",
+        "SymPy"
+      ],
+      "title": {
+        "en": "Calculus I for Data Science",
+        "ps-AF": "د ډیټا ساینس لپاره کلکولس ۱",
+        "fa-AF": "حسابان ۱ برای Data Science"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "DS101",
+      "code": "DS-101",
+      "semester": 1,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "JupyterLab",
+        "Pandas",
+        "Matplotlib"
+      ],
+      "title": {
+        "en": "Introduction to Data Science",
+        "ps-AF": "د ډیټا ساینس پېژندنه",
+        "fa-AF": "مقدمه‌ای بر Data Science"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "CS102",
+      "code": "CS-102",
+      "semester": 1,
+      "group": "computing",
+      "credits": 2,
+      "practical": 1,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "LibreOffice",
+        "Firefox"
+      ],
+      "title": {
+        "en": "Information and Communication Technology",
+        "ps-AF": "معلوماتي او مخابراتي ټکنالوژي",
+        "fa-AF": "تکنالوژی معلوماتی و مخابراتی"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "ENG101",
+      "code": "ENG-101",
+      "semester": 1,
+      "group": "general",
+      "credits": 2,
+      "practical": 1,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "LibreOffice"
+      ],
+      "title": {
+        "en": "English Language I",
+        "ps-AF": "انګلیسي ژبه ۱",
+        "fa-AF": "زبان انگلیسی ۱"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "GE101",
+      "code": "GE-101",
+      "semester": 1,
+      "group": "general",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Contemporary History of Afghanistan",
+        "ps-AF": "د افغانستان معاصر تاریخ",
+        "fa-AF": "تاریخ معاصر افغانستان"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC101",
+      "code": "IC-101",
+      "semester": 1,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Belief System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام اعتقادي نظام",
+        "fa-AF": "ثقافت اسلامی: نظام اعتقادی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC102",
+      "code": "IC-102",
+      "semester": 1,
+      "group": "islamic",
+      "credits": 1,
+      "practical": 1,
+      "theory": 0,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Quran Recitation and Tajweed",
+        "ps-AF": "د قرآن کریم تلاوت او تجوید",
+        "fa-AF": "تلاوت قرآن کریم و تجوید"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "CS121",
+      "code": "CS-121",
+      "semester": 2,
+      "group": "computing",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS101"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "Git",
+        "Pytest"
+      ],
+      "title": {
+        "en": "Object-Oriented Programming with Python",
+        "ps-AF": "په پایتون کې څیزمحوره پروګرام لیکنه",
+        "fa-AF": "برنامه‌نویسی شی‌گرا با پایتون"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "MATH121",
+      "code": "MATH-121",
+      "semester": 2,
+      "group": "math",
+      "credits": 3,
+      "practical": 0,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "MATH101"
+      ],
+      "corequisites": [],
+      "tools": [
+        "NumPy",
+        "GeoGebra"
+      ],
+      "title": {
+        "en": "Linear Algebra",
+        "ps-AF": "خطي الجبر",
+        "fa-AF": "الجبر خطی"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "MATH122",
+      "code": "MATH-122",
+      "semester": 2,
+      "group": "math",
+      "credits": 3,
+      "practical": 0,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [
+        "Python"
+      ],
+      "title": {
+        "en": "Discrete Mathematics",
+        "ps-AF": "جلا ریاضیات",
+        "fa-AF": "ریاضیات گسسته"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "MATH123",
+      "code": "MATH-123",
+      "semester": 2,
+      "group": "math",
+      "credits": 3,
+      "practical": 0,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "MATH101"
+      ],
+      "corequisites": [],
+      "tools": [
+        "SymPy"
+      ],
+      "title": {
+        "en": "Calculus II",
+        "ps-AF": "کلکولس ۲",
+        "fa-AF": "حسابان ۲"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "ENG121",
+      "code": "ENG-121",
+      "semester": 2,
+      "group": "general",
+      "credits": 2,
+      "practical": 1,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [
+        "ENG101"
+      ],
+      "corequisites": [],
+      "tools": [
+        "LibreOffice"
+      ],
+      "title": {
+        "en": "English Language II",
+        "ps-AF": "انګلیسي ژبه ۲",
+        "fa-AF": "زبان انگلیسی ۲"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC121",
+      "code": "IC-121",
+      "semester": 2,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Worship System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام عبادي نظام",
+        "fa-AF": "ثقافت اسلامی: نظام عبادی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC122",
+      "code": "IC-122",
+      "semester": 2,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Seerah of Prophet Muhammad (peace be upon him)",
+        "ps-AF": "د حضرت محمد (ص) سیرت",
+        "fa-AF": "سیرت حضرت محمد (ص)"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "CS201",
+      "code": "CS-201",
+      "semester": 3,
+      "group": "computing",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS121",
+        "MATH122"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "Pytest"
+      ],
+      "title": {
+        "en": "Data Structures and Algorithms",
+        "ps-AF": "د ډیټا جوړښتونه او الګوریتمونه",
+        "fa-AF": "ساختمان‌های داده و الگوریتم‌ها"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "CS202",
+      "code": "CS-202",
+      "semester": 3,
+      "group": "computing",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS121"
+      ],
+      "corequisites": [],
+      "tools": [
+        "PostgreSQL",
+        "SQLite"
+      ],
+      "title": {
+        "en": "Database Management Systems",
+        "ps-AF": "د ډیټابېس مدیریت سیستمونه",
+        "fa-AF": "سیستم‌های مدیریت دیتابیس"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "STAT201",
+      "code": "STAT-201",
+      "semester": 3,
+      "group": "math",
+      "credits": 3,
+      "practical": 0,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "MATH123"
+      ],
+      "corequisites": [],
+      "tools": [
+        "SciPy",
+        "R"
+      ],
+      "title": {
+        "en": "Probability Theory",
+        "ps-AF": "د احتمال تیوري",
+        "fa-AF": "تیوری احتمال"
+      },
+      "ministryCategory": "basic"
+    },
+    {
+      "id": "DS201",
+      "code": "DS-201",
+      "semester": 3,
+      "group": "data",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS101",
+        "CS121"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Pandas",
+        "KoboToolbox",
+        "JupyterLab"
+      ],
+      "title": {
+        "en": "Data Collection, Wrangling and Exploratory Data Analysis",
+        "ps-AF": "د ډیټا راټولول، سمون او اکتشافي تحلیل",
+        "fa-AF": "گردآوری، آماده‌سازی و تحلیل اکتشافی داده"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "IC201",
+      "code": "IC-201",
+      "semester": 3,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Ethical System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام اخلاقي نظام",
+        "fa-AF": "ثقافت اسلامی: نظام اخلاقی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC202",
+      "code": "IC-202",
+      "semester": 3,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Social System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام ټولنیز نظام",
+        "fa-AF": "ثقافت اسلامی: نظام اجتماعی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "GE201",
+      "code": "GE-201",
+      "semester": 3,
+      "group": "general",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Environmental Science",
+        "ps-AF": "چاپېریالي علوم",
+        "fa-AF": "علوم محیط زیست"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "STAT221",
+      "code": "STAT-221",
+      "semester": 4,
+      "group": "math",
+      "credits": 4,
+      "practical": 1,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "STAT201"
+      ],
+      "corequisites": [],
+      "tools": [
+        "R",
+        "SciPy",
+        "Statsmodels"
+      ],
+      "title": {
+        "en": "Statistical Inference and Computational Statistics",
+        "ps-AF": "احصایوي استنباط او محاسبوي احصایه",
+        "fa-AF": "استنباط آماری و احصائیه محاسباتی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "CS221",
+      "code": "CS-221",
+      "semester": 4,
+      "group": "computing",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS201"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "Pytest"
+      ],
+      "title": {
+        "en": "Design and Analysis of Algorithms",
+        "ps-AF": "د الګوریتمونو طرحه او تحلیل",
+        "fa-AF": "طراحی و تحلیل الگوریتم‌ها"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "CS222",
+      "code": "CS-222",
+      "semester": 4,
+      "group": "computing",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS201"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Linux",
+        "Git"
+      ],
+      "title": {
+        "en": "Operating Systems and Linux",
+        "ps-AF": "چلیز سیستمونه او لینکس",
+        "fa-AF": "سیستم‌های عامل و لینوکس"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS221",
+      "code": "DS-221",
+      "semester": 4,
+      "group": "data",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS201",
+        "CS202"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Matplotlib",
+        "Power BI Desktop",
+        "LibreOffice"
+      ],
+      "title": {
+        "en": "Data Visualization and Business Intelligence",
+        "ps-AF": "د ډیټا انځوریزول او سوداګریزه ځیرکتیا",
+        "fa-AF": "تصویرسازی داده و هوشمندی تجاری"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS222",
+      "code": "DS-222",
+      "semester": 4,
+      "group": "data",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS201",
+        "STAT201"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "Scikit-learn"
+      ],
+      "title": {
+        "en": "Artificial Intelligence",
+        "ps-AF": "مصنوعي ځیرکتیا",
+        "fa-AF": "هوش مصنوعی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "IC221",
+      "code": "IC-221",
+      "semester": 4,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Intellectual Education",
+        "ps-AF": "اسلامي ثقافت: فکري روزنه",
+        "fa-AF": "ثقافت اسلامی: تربیت فکری"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC222",
+      "code": "IC-222",
+      "semester": 4,
+      "group": "islamic",
+      "credits": 1,
+      "practical": 0,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Religions and Sects",
+        "ps-AF": "اسلامي ثقافت: دینونه او فرقې",
+        "fa-AF": "ثقافت اسلامی: ادیان و فرق"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "DS301",
+      "code": "DS-301",
+      "semester": 5,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "MATH121",
+        "STAT221",
+        "DS222"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Scikit-learn",
+        "Pandas",
+        "XGBoost"
+      ],
+      "title": {
+        "en": "Machine Learning and Data Mining",
+        "ps-AF": "د ماشین زده‌کړه او د ډیټا کان‌کېندنه",
+        "fa-AF": "یادگیری ماشین و داده‌کاوی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS302",
+      "code": "DS-302",
+      "semester": 5,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS202",
+        "CS222"
+      ],
+      "corequisites": [],
+      "tools": [
+        "PostgreSQL",
+        "DuckDB",
+        "Apache Airflow"
+      ],
+      "title": {
+        "en": "Data Engineering and Data Warehousing",
+        "ps-AF": "د ډیټا انجنیري او زېرمتونونه",
+        "fa-AF": "انجنیری داده و انبار داده"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "STAT301",
+      "code": "STAT-301",
+      "semester": 5,
+      "group": "math",
+      "credits": 4,
+      "practical": 1,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "STAT221",
+        "MATH121"
+      ],
+      "corequisites": [],
+      "tools": [
+        "R",
+        "Statsmodels"
+      ],
+      "title": {
+        "en": "Regression Analysis and Statistical Modeling",
+        "ps-AF": "د رګرېشن تحلیل او احصایوي ماډل جوړونه",
+        "fa-AF": "تحلیل رگرسیون و مدل‌سازی آماری"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "CS301",
+      "code": "CS-301",
+      "semester": 5,
+      "group": "computing",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS201",
+        "CS222"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Git",
+        "Pytest",
+        "FastAPI"
+      ],
+      "title": {
+        "en": "Software Engineering for Data Science",
+        "ps-AF": "د ډیټا ساینس لپاره د سافټویر انجنیري",
+        "fa-AF": "انجنیری نرم‌افزار برای Data Science"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "IC301",
+      "code": "IC-301",
+      "semester": 5,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Political System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام سیاسي نظام",
+        "fa-AF": "ثقافت اسلامی: نظام سیاسی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "IC302",
+      "code": "IC-302",
+      "semester": 5,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Administrative System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام اداري نظام",
+        "fa-AF": "ثقافت اسلامی: نظام اداری اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "DS321",
+      "code": "DS-321",
+      "semester": 6,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS301",
+        "MATH123"
+      ],
+      "corequisites": [],
+      "tools": [
+        "PyTorch",
+        "NumPy"
+      ],
+      "title": {
+        "en": "Deep Learning and Neural Networks",
+        "ps-AF": "ژوره زده‌کړه او عصبي شبکې",
+        "fa-AF": "یادگیری عمیق و شبکه‌های عصبی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS322",
+      "code": "DS-322",
+      "semester": 6,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS302",
+        "CS222"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Apache Spark",
+        "Parquet tooling"
+      ],
+      "title": {
+        "en": "Big Data and Distributed Computing",
+        "ps-AF": "لویه ډیټا او وېشل شوې محاسبه",
+        "fa-AF": "کلان‌داده و محاسبات توزیع‌شده"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "STAT321",
+      "code": "STAT-321",
+      "semester": 6,
+      "group": "math",
+      "credits": 4,
+      "practical": 1,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "STAT301"
+      ],
+      "corequisites": [],
+      "tools": [
+        "R",
+        "Statsmodels"
+      ],
+      "title": {
+        "en": "Time Series Analysis and Forecasting",
+        "ps-AF": "د وختي لړیو تحلیل او وړاندوینه",
+        "fa-AF": "تحلیل سری‌های زمانی و پیش‌بینی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS323",
+      "code": "DS-323",
+      "semester": 6,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "CS301",
+        "DS301"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Docker",
+        "MLflow",
+        "FastAPI"
+      ],
+      "title": {
+        "en": "Cloud Computing and MLOps",
+        "ps-AF": "ورېځیزه محاسبه او د ماشین زده‌کړې عملیات (MLOps)",
+        "fa-AF": "محاسبات ابری و عملیات یادگیری ماشین (MLOps)"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS324",
+      "code": "DS-324",
+      "semester": 6,
+      "group": "research",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "STAT221",
+        "ENG121"
+      ],
+      "corequisites": [],
+      "tools": [
+        "LibreOffice",
+        "JupyterLab"
+      ],
+      "title": {
+        "en": "Research Methodology and Scientific Writing",
+        "ps-AF": "د څېړنې تګلاره او علمي لیکنه",
+        "fa-AF": "روش تحقیق و نگارش علمی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "IC321",
+      "code": "IC-321",
+      "semester": 6,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Economic System of Islam",
+        "ps-AF": "اسلامي ثقافت: د اسلام اقتصادي نظام",
+        "fa-AF": "ثقافت اسلامی: نظام اقتصادی اسلام"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "DS401",
+      "code": "DS-401",
+      "semester": 7,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS301",
+        "DS321"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Python",
+        "PyTorch",
+        "Hugging Face libraries"
+      ],
+      "title": {
+        "en": "Natural Language Processing",
+        "ps-AF": "د طبیعي ژبې پروسس",
+        "fa-AF": "پردازش زبان طبیعی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "MATH401",
+      "code": "MATH-401",
+      "semester": 7,
+      "group": "math",
+      "credits": 4,
+      "practical": 1,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "MATH121",
+        "MATH123",
+        "DS301"
+      ],
+      "corequisites": [],
+      "tools": [
+        "SciPy",
+        "NumPy"
+      ],
+      "title": {
+        "en": "Optimization Methods for Data Science",
+        "ps-AF": "د ډیټا ساینس د بهینه‌کولو طریقې",
+        "fa-AF": "روش‌های بهینه‌سازی برای Data Science"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS4A1",
+      "code": "DS-4A1",
+      "semester": 7,
+      "group": "ai",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS321",
+        "MATH121"
+      ],
+      "corequisites": [],
+      "tools": [
+        "OpenCV",
+        "PyTorch"
+      ],
+      "title": {
+        "en": "Computer Vision and Digital Image Processing",
+        "ps-AF": "کمپیوټري لید او د ډیجیټلي انځور پروسس",
+        "fa-AF": "بینایی کمپیوتر و پردازش تصویر دیجیتل"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS492",
+      "code": "DS-492",
+      "semester": 7,
+      "group": "research",
+      "credits": 3,
+      "practical": 2,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [
+        "DS324"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Git",
+        "LibreOffice"
+      ],
+      "title": {
+        "en": "Final Year Project I",
+        "ps-AF": "د وروستي کال پروژه ۱",
+        "fa-AF": "پروژه سال نهایی ۱"
+      },
+      "ministryCategory": "monograph"
+    },
+    {
+      "id": "IC401",
+      "code": "IC-401",
+      "semester": 7,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Culture: Quran and Contemporary Sciences",
+        "ps-AF": "اسلامي ثقافت: قرآن کریم او معاصر علوم",
+        "fa-AF": "ثقافت اسلامی: قرآن کریم و علوم معاصر"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "DS493",
+      "code": "DS-493",
+      "semester": 7,
+      "group": "research",
+      "credits": 3,
+      "practical": 3,
+      "theory": 0,
+      "kind": "required",
+      "prerequisites": [
+        "DS324",
+        "CS301"
+      ],
+      "corequisites": [],
+      "tools": [
+        "LibreOffice",
+        "Git"
+      ],
+      "title": {
+        "en": "Industrial Internship",
+        "ps-AF": "مسلکي کارآموزي",
+        "fa-AF": "کارآموزی صنعتی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS421",
+      "code": "DS-421",
+      "semester": 8,
+      "group": "data",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "DS401",
+        "DS323"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Hugging Face libraries",
+        "PyTorch",
+        "Local model inference"
+      ],
+      "title": {
+        "en": "Generative AI and Large Language Models",
+        "ps-AF": "تولیدوونکې مصنوعي ځیرکتیا او لوی ژبني ماډلونه",
+        "fa-AF": "هوش مصنوعی مولد و مدل‌های بزرگ زبانی"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS422",
+      "code": "DS-422",
+      "semester": 8,
+      "group": "data",
+      "credits": 4,
+      "practical": 1,
+      "theory": 3,
+      "kind": "required",
+      "prerequisites": [
+        "DS302",
+        "DS324"
+      ],
+      "corequisites": [],
+      "tools": [
+        "PostgreSQL",
+        "Git"
+      ],
+      "title": {
+        "en": "Data Governance, Security, Privacy and Responsible AI",
+        "ps-AF": "د ډیټا اداره، امنیت، محرمیت او مسؤلانه مصنوعي ځیرکتیا",
+        "fa-AF": "حاکمیت داده، امنیت، محرمیت و هوش مصنوعی مسئولانه"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "STAT421",
+      "code": "STAT-421",
+      "semester": 8,
+      "group": "math",
+      "credits": 3,
+      "practical": 1,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [
+        "STAT301",
+        "DS324"
+      ],
+      "corequisites": [],
+      "tools": [
+        "R",
+        "Statsmodels"
+      ],
+      "title": {
+        "en": "Causal Inference and Experimental Design",
+        "ps-AF": "علّي استنباط او د ازموینو طرحه",
+        "fa-AF": "استنباط علی و طراحی آزمایش"
+      },
+      "ministryCategory": "professional"
+    },
+    {
+      "id": "DS494",
+      "code": "DS-494",
+      "semester": 8,
+      "group": "elective",
+      "credits": 4,
+      "practical": 2,
+      "theory": 2,
+      "kind": "slot",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Specialization Elective",
+        "ps-AF": "اختصاصي اختیاري مضمون ۲",
+        "fa-AF": "مضمون اختیاری تخصصی ۲"
+      },
+      "ministryCategory": "elective"
+    },
+    {
+      "id": "IC421",
+      "code": "IC-421",
+      "semester": 8,
+      "group": "islamic",
+      "credits": 2,
+      "practical": 0,
+      "theory": 2,
+      "kind": "required",
+      "prerequisites": [],
+      "corequisites": [],
+      "tools": [],
+      "title": {
+        "en": "Islamic Civilization",
+        "ps-AF": "اسلامي تمدن",
+        "fa-AF": "تمدن اسلامی"
+      },
+      "ministryCategory": "inclusive"
+    },
+    {
+      "id": "DS495",
+      "code": "DS-495",
+      "semester": 8,
+      "group": "research",
+      "credits": 3,
+      "practical": 2,
+      "theory": 1,
+      "kind": "required",
+      "prerequisites": [
+        "DS492"
+      ],
+      "corequisites": [],
+      "tools": [
+        "Git",
+        "LibreOffice"
+      ],
+      "title": {
+        "en": "Final Year Project II and Defense",
+        "ps-AF": "د وروستي کال پروژه ۲ او دفاع",
+        "fa-AF": "پروژه سال نهایی ۲ و دفاع"
+      },
+      "ministryCategory": "monograph"
+    }
+  ]
+}
